@@ -1,6 +1,6 @@
 # RAG Pipeline
 
-Production RAG pipeline using LangChain, ChromaDB, and OpenAI GPT-4o-mini.
+A Python RAG prototype using LangChain, ChromaDB, and OpenAI GPT-4o-mini.
 
 ## Architecture
 Document -> Chunking -> Embeddings -> ChromaDB -> Retrieval -> LLM -> Answer
